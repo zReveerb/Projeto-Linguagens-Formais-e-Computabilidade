@@ -1,0 +1,72 @@
+{
+    "estados": ["q_start", "q_push", "q_pop", "q_final"],
+    "alfabeto_entrada": ["a", "b"],
+    "alfabeto_pilha": ["a", "b", "$"],
+    "estado_inicial": "q_start",
+    "estados_finais": ["q_final"],
+    "transicoes": [
+        {
+            "estado_origem": "q_start",
+            "leitura": "",
+            "topo_pilha": "",
+            "substituir_topo": "$",
+            "estado_destino": "q_push"
+        },
+        {
+            "estado_origem": "q_push",
+            "leitura": "a",
+            "topo_pilha": "",
+            "substituir_topo": "a",
+            "estado_destino": "q_push"
+        },
+        {
+            "estado_origem": "q_push",
+            "leitura": "b",
+            "topo_pilha": "",
+            "substituir_topo": "b",
+            "estado_destino": "q_push"
+        },
+        {
+            "estado_origem": "q_push",
+            "leitura": "",
+            "topo_pilha": "",
+            "substituir_topo": "",
+            "estado_destino": "q_pop"
+        },
+        {
+            "estado_origem": "q_push",
+            "leitura": "a",
+            "topo_pilha": "",
+            "substituir_topo": "",
+            "estado_destino": "q_pop"
+        },
+        {
+            "estado_origem": "q_push",
+            "leitura": "b",
+            "topo_pilha": "",
+            "substituir_topo": "",
+            "estado_destino": "q_pop"
+        },
+        {
+            "estado_origem": "q_pop",
+            "leitura": "a",
+            "topo_pilha": "a",
+            "substituir_topo": "",
+            "estado_destino": "q_pop"
+        },
+        {
+            "estado_origem": "q_pop",
+            "leitura": "b",
+            "topo_pilha": "b",
+            "substituir_topo": "",
+            "estado_destino": "q_pop"
+        },
+        {
+            "estado_origem": "q_pop",
+            "leitura": "",
+            "topo_pilha": "$",
+            "substituir_topo": "",
+            "estado_destino": "q_final"
+        }
+    ]
+}
